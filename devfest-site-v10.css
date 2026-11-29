@@ -4894,3 +4894,51 @@ h2.tw-pair { font-weight: 800 !important; letter-spacing: -0.035em !important; l
 .hero-meta > div:nth-child(3) > svg { box-shadow: none !important; }
 /* date text: a lighter red that still reads well on the pink tint (4.8:1) */
 .hero-meta > div:nth-child(1) { color: #c5372c !important; }
+
+/* Sponsorship on phones: Bronze card a little closer to the "Sponsorship Packages with a Table" line (64px → 40px) */
+@media (max-width: 767px) {
+  #packages { padding-top: 1rem !important; }
+}
+
+/* Join Our Communities: a little less air above it after the partner logos (gap 160px → 128px) */
+.community-join-section { padding-top: 3rem !important; }
+
+/* Group-rates note on phones: icon and title share the first row, the text runs the full card
+   width below them (no narrow column beside the icon); "pretty" wrapping avoids a lone last word */
+@media (max-width: 639px) {
+  .pkg-group-note {
+    display: grid !important;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    column-gap: 12px;
+    row-gap: 12px;
+    padding: 20px;
+  }
+  .pkg-group-text { display: contents; }
+  .pkg-group-icon { width: 40px; height: 40px; border-radius: 12px; }
+  .pkg-group-title { margin: 0; font-size: 17px; line-height: 1.3; }
+  .pkg-group-body { grid-column: 1 / -1; font-size: 15px; line-height: 1.55; text-wrap: pretty; }
+}
+@media (max-width: 639px) { .pkg-group-title { text-wrap: balance; } }
+
+/* Gallery arrows: the ‹ › text glyphs sit off-centre (font metrics differ per device, most visibly
+   on iOS), so the glyph is hidden and an SVG chevron is drawn, centred exactly in the circle.
+   The arrow tip is nudged 1px towards its direction for optical balance. */
+.gal-arrow {
+  font-size: 0 !important;
+  color: transparent !important;
+}
+.gal-arrow::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 20px;
+  height: 20px;
+  margin: -10px 0 0 -10px;
+  background: #fff;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M15 5l-7 7 7 7'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M15 5l-7 7 7 7'/%3E%3C/svg%3E") center / contain no-repeat;
+  pointer-events: none;
+}
+.gal-arrow[data-dir="next"]::after { transform: scaleX(-1); }
