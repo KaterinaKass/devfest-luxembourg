@@ -4875,3 +4875,22 @@ h2.tw-pair { font-weight: 800 !important; letter-spacing: -0.035em !important; l
 /* CFP subtitle: centred under the centred heading, left-aligned only in the side-by-side layout */
 .cfp-sub{margin-left:auto!important;margin-right:auto!important}
 @media(min-width:1024px){.cfp-sub{margin-left:0!important}}
+
+/* Hero pills: the coloured circle is drawn with padding instead of a box-shadow ring.
+   iOS Safari clips an SVG's own content to its border-radius, which chipped the corners of the
+   calendar icon (its square reaches the edges of the 15px box). With padding the round clip is
+   7px outside the icon, so nothing is cut. Same 29px circle and position as before. */
+.hero-meta > div > svg {
+  box-sizing: content-box !important;
+  width: 15px !important;
+  height: 15px !important;
+  padding: 7px !important;
+  margin: 0 !important;
+  border-radius: 50% !important;
+  box-shadow: none !important;
+}
+.hero-meta > div:nth-child(1) > svg,
+.hero-meta > div:nth-child(2) > svg,
+.hero-meta > div:nth-child(3) > svg { box-shadow: none !important; }
+/* date text: a lighter red that still reads well on the pink tint (4.8:1) */
+.hero-meta > div:nth-child(1) { color: #c5372c !important; }
