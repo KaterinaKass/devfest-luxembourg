@@ -4942,3 +4942,32 @@ h2.tw-pair { font-weight: 800 !important; letter-spacing: -0.035em !important; l
   pointer-events: none;
 }
 .gal-arrow[data-dir="next"]::after { transform: scaleX(-1); }
+
+/* Hero pills, take 2: WebKit (Safari, iOS) clips an <svg>'s drawing to a circle inside its own
+   content box whenever the svg itself has border-radius, so padding did not help. The coloured
+   circle now lives on a wrapper span; the svg has no radius, background or clipping at all. */
+.hero-meta .hm-ic {
+  flex-shrink: 0;
+  width: 29px;
+  height: 29px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+.hero-meta .hm-ic svg {
+  display: block;
+  width: 15px !important;
+  height: 15px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border-radius: 0 !important;
+  background: none !important;
+  box-shadow: none !important;
+  overflow: visible !important;
+  color: #fff !important;
+}
+.hero-meta > div:nth-child(1) .hm-ic { background: #ea4335; }
+.hero-meta > div:nth-child(2) .hm-ic { background: #34a853; }
+.hero-meta > div:nth-child(3) .hm-ic { background: #4285f4; }
