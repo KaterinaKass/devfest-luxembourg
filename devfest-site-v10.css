@@ -4971,3 +4971,9 @@ h2.tw-pair { font-weight: 800 !important; letter-spacing: -0.035em !important; l
 .hero-meta > div:nth-child(1) .hm-ic { background: #ea4335; }
 .hero-meta > div:nth-child(2) .hm-ic { background: #34a853; }
 .hero-meta > div:nth-child(3) .hm-ic { background: #4285f4; }
+
+/* Early Bird chick: desktop only. On phones and tablets a tap triggers the hover state,
+   so the chick popped up behind the ticket; hide it on touch devices and narrow screens. */
+@media (hover: none), (pointer: coarse), (max-width: 767px) {
+  .eb-bird { display: none !important; }
+}
