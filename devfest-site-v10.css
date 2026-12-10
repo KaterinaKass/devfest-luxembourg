@@ -4977,3 +4977,9 @@ h2.tw-pair { font-weight: 800 !important; letter-spacing: -0.035em !important; l
 @media (hover: none), (pointer: coarse), (max-width: 767px) {
   .eb-bird { display: none !important; }
 }
+
+/* Belval Digital: stacked lockup, sized in the white card */
+.partner-link img[alt="Belval Digital"] {
+  max-height: 84px !important;
+  max-width: 100% !important;
+}
