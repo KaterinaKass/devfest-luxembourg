@@ -486,3 +486,15 @@
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(q);
   q();
 })();
+
+// Call for Papers perks: the light inside each card follows the cursor (styles: .cfp-perk)
+(function () {
+  if (!window.matchMedia || !window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
+  document.addEventListener("pointermove", function (e) {
+    var c = e.target && e.target.closest ? e.target.closest(".cfp-perk") : null;
+    if (!c) return;
+    var r = c.getBoundingClientRect();
+    c.style.setProperty("--x", (e.clientX - r.left) + "px");
+    c.style.setProperty("--y", (e.clientY - r.top) + "px");
+  }, { passive: true });
+})();
