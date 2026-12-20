@@ -1,0 +1,88 @@
+import { partnerFigma, partnerGdg, partnerGoogle, partnerLuxembourg, partnerLuxeureka } from "../images.js";
+
+export const PARTNERS = [
+  {
+    href: "https://developers.google.com/community",
+    name: "Google",
+    label: "GOLD SPONSOR",
+    labelFR: "SPONSOR OR",
+    logo: partnerGoogle,
+  },
+  {
+    href: "https://friends.figma.com/luxembourg/",
+    name: "Figma",
+    label: "SILVER SPONSOR",
+    labelFR: "SPONSOR ARGENT",
+    logo: partnerFigma,
+  },
+  {
+    href: "https://luxembourg.lu/",
+    name: "Luxembourg - Let's Make It Happen",
+    label: "COMMUNITY PARTNER",
+    labelFR: "PARTENAIRE COMMUNAUTÉ",
+    logo: partnerLuxembourg,
+  },
+  {
+    href: "https://luxeureka.lu/",
+    name: "LuxEureka",
+    label: "COMMUNICATION PARTNER",
+    labelFR: "PARTENAIRE COMMUNICATION",
+    logo: partnerLuxeureka,
+  },
+  {
+    href: "https://women-in-tech.org/luxembourg/",
+    name: "Women in Tech Luxembourg",
+    label: "COMMUNITY PARTNER",
+    labelFR: "PARTENAIRE COMMUNAUTÉ",
+    logo: "/images/partners/women-in-tech-luxembourg.webp",
+  },
+  {
+    href: "https://www.uni.lu/",
+    name: "Université du Luxembourg",
+    label: "TALENT PARTNER",
+    labelFR: "PARTENAIRE TALENTS",
+    logo: "https://storage.googleapis.com/b2match-as-1/GDMZS2uHHmzDdevNR86VUZDf",
+  },
+  {
+    href: "https://www.dlh.lu/",
+    name: "Digital Learning Hub",
+    label: "LEARNING PARTNER",
+    labelFR: "PARTENAIRE FORMATION",
+    logo: "/optimized/partner-digital-learning-hub.webp",
+  },
+  {
+    href: "https://42luxembourg.lu/",
+    name: "42 Luxembourg",
+    label: "INFORMATION PARTNER",
+    labelFR: "PARTENAIRE INFORMATION",
+    logo: "/images/partners/42-luxembourg.png",
+  },
+  {
+    href: "https://www.womentechmakers.com/",
+    name: "Women Techmakers",
+    label: "COMMUNITY PARTNER",
+    labelFR: "PARTENAIRE COMMUNAUTÉ",
+    logo: "/images/partners/women-techmakers.webp",
+  },
+  {
+    href: "https://www.siliconluxembourg.lu/",
+    name: "Silicon Luxembourg",
+    label: "MEDIA PARTNER",
+    labelFR: "PARTENAIRE MÉDIAS",
+    logo: "https://storage.googleapis.com/b2match-as-1/94h9pG877KCsZCsYvgeciQXy",
+  },
+  {
+    href: "https://belval-digital.lu/",
+    name: "Belval Digital",
+    label: "INFORMATION PARTNER",
+    labelFR: "PARTENAIRE INFORMATION",
+    logo: "/images/partners/belval-digital.webp?v=2",
+  },
+  {
+    href: "https://gdg.community.dev/gdg-luxembourg/",
+    name: "GDG Luxembourg",
+    label: "COMMUNITY PARTNER",
+    labelFR: "PARTENAIRE COMMUNAUTÉ",
+    logo: partnerGdg,
+  },
+];

@@ -1,0 +1,16 @@
+export const speakerLuca = "/optimized/speaker-luca-800.webp";
+export const speakerVasilika = "/optimized/speaker-vasilika-800.webp";
+export const speakerAlexander = "/optimized/speaker-alexander-800.webp";
+export const speakerDaniel = "/optimized/speaker-daniel-800.webp";
+export const speakerEkaterina = "/optimized/speaker-ekaterina-800.webp";
+export const speakerEthan = "/optimized/speaker-ethan-800.webp";
+export const speakerClaire = "/optimized/speaker-claire-800.webp";
+export const navLogo = "/optimized/nav-logo-500.webp";
+export const heroLogo = "/optimized/hero-logo-1240.webp";
+export const venueChamberOfCommerce = "/optimized/venue-chamber-of-commerce-1200.webp";
+export const organizerAndrei = "/optimized/organizer-andrei-400.webp";
+export const partnerGoogle = "/optimized/partner-google-600.webp";
+export const partnerFigma = "/optimized/partner-figma-600.webp";
+export const partnerLuxembourg = "/optimized/partner-luxembourg-600.webp";
+export const partnerLuxeureka = "/optimized/partner-luxeureka-600.webp";
+export const partnerGdg = "/optimized/partner-gdg-600.webp";
